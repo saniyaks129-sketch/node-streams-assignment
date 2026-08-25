@@ -1,0 +1,8 @@
+Node.js streams allow reading and writing data sequentially in small chunks.
+This is much more efficient than reading the entire file into memory at once.
+Buffers store raw binary data in fixed-size memory allocations.
+When handling large uploads, downloads, or logs, always flow the data!
+Node.js streams allow reading and writing data sequentially in small chunks.
+This is much more efficient than reading the entire file into memory at once.
+Buffers store raw binary data in fixed-size memory allocations.
+When handling large uploads, downloads, or logs, always flow the data!
